@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Musica no Chat
+# config pessoal (posicao do chat na sua tela)
+config.json
+# letras baixadas tem direitos autorais: ficam so no seu PC
+letras/*
+!letras/.gitkeep
